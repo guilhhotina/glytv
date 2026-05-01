@@ -1,0 +1,19 @@
+{
+  "burger": {
+    "normal": "assets/ui/burger.png",
+    "active": "assets/ui/burger-active.png",
+    "width": 44,
+    "height": 36
+  },
+  "menuItem": {
+    "normal": "assets/ui/menu-item.png",
+    "active": "assets/ui/menu-item-active.png",
+    "width": 312,
+    "height": 50
+  },
+  "cardShadow": {
+    "asset": "assets/ui/card-shadow.png",
+    "width": 236,
+    "height": 326
+  }
+}

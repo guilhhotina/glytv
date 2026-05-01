@@ -1,0 +1,76 @@
+{
+  "generatedAt": "2026-05-01T04:38:31.317Z",
+  "card": {
+    "width": 220,
+    "height": 310,
+    "radius": 18
+  },
+  "sections": [
+    {
+      "title": "Destaques",
+      "items": [
+        {
+          "title": "FSociety",
+          "meta": "Thriller • 2015",
+          "description": "Hackers, paranoia e uma vontade enorme de apertar reset no mundo inteiro.",
+          "poster": "linear-gradient(135deg, #1f2937, #00f5d4)",
+          "asset": "assets/catalog/destaques-01-fsociety.png",
+          "activeAsset": "assets/catalog/destaques-01-fsociety-active.png"
+        },
+        {
+          "title": "Espelho Preto",
+          "meta": "Sci-fi • 2011",
+          "description": "Histórias estranhas sobre telas, desejos e futuros próximos onde a tecnologia sempre cobra um preço.",
+          "poster": "linear-gradient(135deg, #111827, #7c3aed)",
+          "asset": "assets/catalog/destaques-02-espelho-preto.png",
+          "activeAsset": "assets/catalog/destaques-02-espelho-preto-active.png"
+        },
+        {
+          "title": "Rápidos e Raivosos",
+          "meta": "Ação • 2001",
+          "description": "Família, carros impossíveis e física sendo deixada pra lá.",
+          "poster": "linear-gradient(135deg, #fb7185, #f97316)",
+          "asset": "assets/catalog/destaques-03-rapidos-e-raivosos.png",
+          "activeAsset": "assets/catalog/destaques-03-rapidos-e-raivosos-active.png"
+        },
+        {
+          "title": "Jogo dos Tronos",
+          "meta": "Fantasia • 2011",
+          "description": "Famílias poderosas, dragões e decisões péssimas em sequência histórica.",
+          "poster": "linear-gradient(135deg, #93c5fd, #1e1b4b)",
+          "asset": "assets/catalog/destaques-04-jogo-dos-tronos.png",
+          "activeAsset": "assets/catalog/destaques-04-jogo-dos-tronos-active.png"
+        },
+        {
+          "title": "Opossoomins",
+          "meta": "Aventura • 1990",
+          "description": "Criaturinhas tranquilas vivendo aventuras fofas, estranhas e estranhamente profundas.",
+          "poster": "linear-gradient(135deg, #a7f3d0, #38bdf8)",
+          "asset": "assets/catalog/destaques-05-opossoomins.png",
+          "activeAsset": "assets/catalog/destaques-05-opossoomins-active.png"
+        }
+      ]
+    },
+    {
+      "title": "Continuar assistindo",
+      "items": [
+        {
+          "title": "Os Mortos que Andam",
+          "meta": "Ep. 3 • 42 min",
+          "description": "Zumbis, drama em grupo e decisões humanas quase sempre piores que os monstros.",
+          "poster": "linear-gradient(135deg, #64748b, #3f1d1d)",
+          "asset": "assets/catalog/continuar-assistindo-01-os-mortos-que-andam.png",
+          "activeAsset": "assets/catalog/continuar-assistindo-01-os-mortos-que-andam-active.png"
+        },
+        {
+          "title": "Impossível de Vencer",
+          "meta": "Ep. 1 • 31 min",
+          "description": "Heróis, alienígenas e dominação mundial.",
+          "poster": "linear-gradient(135deg, #facc15, #2563eb)",
+          "asset": "assets/catalog/continuar-assistindo-02-impossivel-de-vencer.png",
+          "activeAsset": "assets/catalog/continuar-assistindo-02-impossivel-de-vencer-active.png"
+        }
+      ]
+    }
+  ]
+}

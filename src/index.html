@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"
+        />
+        <title>Gly TV+</title>
+        <link rel="stylesheet" href="styles/app.css" />
+    </head>
+    <body>
+        <main>
+            <canvas id="gameCanvas" width="1280" height="720"></canvas>
+            <img
+                src="assets/rainbow.png"
+                alt="rainbow gradient"
+                style="display: none"
+            />
+            <img
+                src="assets/tv-plus-cheese.png"
+                alt="tv plus text mask"
+                style="display: none"
+            />
+        </main>
+
+        <script src="logo-layout.js"></script>
+        <script src="game.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@gamely/core-native-html5@0.1.4"></script>
+        <script type="module" src="js/app.js"></script>
+    </body>
+</html>
